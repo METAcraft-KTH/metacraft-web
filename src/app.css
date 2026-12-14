@@ -43,6 +43,13 @@
     font-weight: normal;
     font-style: normal;
 }
+@font-face {
+    font-family: 'Bump It Up';
+    /* CC BY-SA 3.0, Aaron Amar, see bump-it-up/license.txt */
+    src: url('$lib/fonts/bump-it-up/bump-it-up.otf.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
 
 @import 'tailwindcss';
 
@@ -77,6 +84,7 @@ html {
     --font-mc: 'Mojangles', sans-serif;
     --font-five: 'Five', sans-serif;
     --font-ten: 'MinecraftTen', sans-serif;
+    --font-bump: 'Bump It Up', sans-serif;
 }
 
 .bg-white-concrete-powder {
